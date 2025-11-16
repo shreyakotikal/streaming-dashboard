@@ -1,0 +1,15 @@
+// For TMDB movie list result
+export interface Movie {
+  id: number;
+  title: string;
+  overview: string;
+  poster_path: string;
+  backdrop_path: string;
+  release_date: string;
+  vote_average: number;
+}
+
+// TMDB API response type
+export interface MovieAPIResponse {
+  results: Movie[];
+}
